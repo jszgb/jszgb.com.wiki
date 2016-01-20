@@ -12,3 +12,5 @@ Meetupovi i konferencije koje planiramo posjetiti:
 * JS Minhen
 * JS Bec
 * JS Budimpesta
+* Frontend Rijeka
+* Frontend Osijek
