@@ -1,0 +1,1 @@
+Pozdrav dobro došli u jsZg Wiki!
