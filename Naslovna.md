@@ -5,4 +5,4 @@ Za sva dodatna pitanja posjetite nas gitter kanal -  https://gitter.im/nodeschoo
 ## Planovi za 2016
 * Redovno mjesecni meetupovi
 * NodeSchool Workshop
-* Obilazak meetupova i konferencija - vise info [ovdje]()
+* Obilazak meetupova i konferencija - [vise info](https://github.com/jszgb/jszgb.github.io/wiki/JS-konferencije-2016)
